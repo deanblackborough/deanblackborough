@@ -7,7 +7,7 @@ I build tools, systems, and maintainable foundations — now focused on C++ tool
 - Creator of Costs to Expect (production SaaS ecosystem)
 
 ### Key Projects
-- Costs to Expect → Production SaaS ecosystem with real users, long-term evolution, and multiple applications ([Budget Pro](https://budget-pro.costs-to-expect.com) / [Budget](https://budget.costs-to-expect.com))
+- Costs to Expect → Production SaaS ecosystem with real users, long-term evolution, and multiple applications ([Budget Pro](https://budget-pro.costs-to-expect.com) / [Budget](https://budget.costs-to-expect.com) / [Cashflow](https://cashflow.costs-to-expect.com))
 - [Prune](https://github.com/deanblackborough/Prune) → Experimental C++23 2D game/editor where gameplay and editing coexist in real time.
 - [Godot 2D Platformer Starter](https://github.com/deanblackborough/godot-platformer) → State-driven 2D platformer starter with clean gameplay architecture
 
