@@ -1,6 +1,6 @@
 ### About
 
-I build tools, systems, and maintainable foundations — now focused on C++ tooling, editors, and game development pipelines.
+I build tools, systems, and maintainable foundations — recently focused on C++ tooling, editors, game development pipelines and data analysis.
 
 - Tech Lead with 30+ years experience across production systems and architecture
 - Background in building production systems and long-lived architectures
@@ -19,6 +19,7 @@ I build tools, systems, and maintainable foundations — now focused on C++ tool
 ### Currently Building
 - Prune → expanding editor workflow, iteration loop, and UI tooling
 - Costs to Expect → Budget Pro, Budget and the REST API
+- Run log → training ledger using my data exported from Garmin API
 - Data pipeline tool → experimental system for building and running data transformationsm
 
 📫 How to reach me: My email is on my profile
