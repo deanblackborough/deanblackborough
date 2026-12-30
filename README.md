@@ -11,6 +11,7 @@ I build tools, systems, and maintainable foundations — recently focused on C++
 - [Prune](https://github.com/deanblackborough/Prune) → Experimental C++23 2D game/editor where gameplay and editing coexist in real time.
 - [Godot 2D Platformer Starter](https://github.com/deanblackborough/godot-platformer) → State-driven 2D platformer starter with clean gameplay architecture
 - [Running Log](https://github.com/deanblackborough/running-training-and-logs) → Uses the Garmin API to analyse my run data and help me plan
+- [Copper Call](https://github.com/deanblackborough/copper-call) → A fast, responsive HTTP client powered by Rust
 
 ### Focus Areas
 - Tooling and editor UX
